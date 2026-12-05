@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ChessMate - Play Chess Online</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- 1. Navigation Bar -->
+  <header>
+    <nav class="navbar">
+      <a href="#" class="logo">Chess<span>Mate</span></a>
+
+      <button type="button" class="menu-toggle" id="menuToggle">Menu</button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#hero">Play</a></li>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#cta">Join</a></li>
+      </ul>
+
+      <div class="auth-buttons" id="authButtons">
+        <button type="button" class="btn btn-dark" id="loginBtn">Log In</button>
+        <button type="button" class="btn btn-green" id="signupBtn">Sign Up</button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- 2. Hero Section + 3. Chessboard Preview on the Right -->
+    <section class="hero" id="hero">
+      <div class="hero-content">
+        <h1>Play Chess Online for Free</h1>
+        <p>Challenge players around the world, solve daily puzzles, and improve your game step by step.</p>
+        <button type="button" class="btn btn-green btn-lg" id="playNowBtn">Play Now</button>
+        <p class="message-box" id="actionMessage"></p>
+      </div>
+
+      <div class="hero-board" id="board-preview">
+        <div class="board-wrapper">
+          <div class="chessboard" id="chessboard"></div>
+          <p class="board-caption">Standard 8x8 Chessboard Preview</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Features Section -->
+    <section class="features-section" id="features">
+      <h2>Chess Features</h2>
+      <div class="features-grid">
+        <article class="feature-card">
+          <h3>Play Online</h3>
+          <p>Play live games in Bullet, Blitz, or Rapid formats against opponents at your level.</p>
+          <button type="button" class="btn btn-green feature-btn" data-feature="Play Online">Play Online</button>
+        </article>
+
+        <article class="feature-card">
+          <h3>Puzzles</h3>
+          <p>Train your tactical vision by solving puzzles focused on forks, pins, and checkmates.</p>
+          <button type="button" class="btn btn-green feature-btn" data-feature="Puzzles">Solve Puzzles</button>
+        </article>
+
+        <article class="feature-card">
+          <h3>Lessons</h3>
+          <p>Learn opening principles, piece rules, and endgame techniques at your own pace.</p>
+          <button type="button" class="btn btn-green feature-btn" data-feature="Lessons">Start Lessons</button>
+        </article>
+
+        <article class="feature-card">
+          <h3>Tournaments</h3>
+          <p>Compete in scheduled online tournaments and track your standing on the leaderboard.</p>
+          <button type="button" class="btn btn-green feature-btn" data-feature="Tournaments">View Tournaments</button>
+        </article>
+      </div>
+    </section>
+
+    <!-- 5. Call-to-Action Section -->
+    <section class="cta-section" id="cta">
+      <h2>Start Your Next Game Today</h2>
+      <p>Create a free account to save your progress and play anytime.</p>
+      <button type="button" class="btn btn-green btn-lg" id="ctaSignupBtn">Create Free Account</button>
+    </section>
+  </main>
+
+  <!-- 6. Footer -->
+  <footer>
+    <div class="footer-container">
+      <div>
+        <h3>ChessMate</h3>
+        <p>Educational homepage inspired by Chess.com.</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#hero">Play Now</a></li>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#cta">Sign Up</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Follow Us</h4>
+        <div class="social-links">
+          <a href="#cta" class="social-link" data-platform="YouTube">YouTube</a>
+          <a href="#cta" class="social-link" data-platform="Discord">Discord</a>
+          <a href="#cta" class="social-link" data-platform="GitHub">GitHub</a>
+        </div>
+      </div>
+    </div>
+    <p class="copyright">&copy; 2026 ChessMate Student Project. All rights reserved.</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
